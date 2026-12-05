@@ -37,3 +37,6 @@ desktop.ini
 # ===== Backups =====
 *.bak
 *.backup
+
+# ===== Sistema =====
+.directory
